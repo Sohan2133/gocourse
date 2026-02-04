@@ -1,0 +1,20 @@
+package basics
+
+import "fmt"
+
+var middlename = "charlie"
+
+func main() {
+	//    var age int
+	//    var name string = "alice"
+	//    var name1 = "bob"
+	//    count := 10
+	fmt.Println(middlename)
+	printName()
+
+}
+
+func printName() {
+	var name string = "David"
+	fmt.Println(name)
+}
