@@ -1,0 +1,40 @@
+package main
+
+import "fmt"
+
+func main() {
+
+	var a, b int = 10, 3
+	var result int
+
+	result = a + b
+	fmt.Println("Addition: ", result)
+
+	result = a - b
+	fmt.Println("Subtraction:", result)
+
+	result = a * b
+	fmt.Println("Multiplication:", result)
+
+	result = a / b
+	fmt.Println("Division:", result)
+
+	result = a % b
+	fmt.Println("Modulus:", result)
+
+	const p float64 = 22.0 / 3.0
+	fmt.Println("full subtraction is:", p)
+
+	// Overflow with signed integer
+	var maxInt int64 = 9223372036854775807 // maximum value for int64
+	fmt.Println("maxInt:", maxInt)
+	maxInt = maxInt + 1
+	fmt.Println("MaInt after overflow:", maxInt)
+
+	// Overflow with unsigned integer
+	var maxUint uint64 = 18446744073709551615 // maximum value for uint64
+	fmt.Println("maxUint:", maxUint)
+	maxUint = maxUint + 1
+	fmt.Println("maxUint after overflow:", maxUint)
+
+}

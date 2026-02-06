@@ -1,0 +1,14 @@
+package basics
+
+const PI = 3.1416 // untyped constant
+const GRAVITY = 9.81
+
+func main() {
+	const DAY int = 7 // typed constant
+	const (
+		SATURDAY = 1
+		SUNDAY   = 2
+		MONDAY   = 3. //const block
+		TUESDAY  = 4
+	)
+}
